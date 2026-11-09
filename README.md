@@ -29,6 +29,16 @@ fig.savefig(
 -->
 ![Example force-time function output by lsforce](example_force_history.png)
 
+> [!note]
+> This repository exists on two Git platforms:
+> * **USGS GitLab** — [`code.usgs.gov/ghsc/lhp/lsforce`](https://code.usgs.gov/ghsc/lhp/lsforce) (primary)
+> * **GitHub** — [`github.com/DOI-USGS/lsforce`](https://github.com/DOI-USGS/lsforce) (mirror)
+>
+> The GitHub repository is a read-only mirror of the USGS GitLab repository. It was created to facilitate user
+> interaction and code visibility for the broader community. **All
+> [issues](https://github.com/DOI-USGS/lsforce/issues/new) and
+> [pull requests](https://github.com/DOI-USGS/lsforce/pulls) should be submitted to the GitHub repository.**
+
 Installation
 ------------
 
@@ -141,3 +151,9 @@ inversion framework for massive landslides. <i>Seismological Research Letters,
 92</i>(4), 2610–2626.
 <a href="https://doi.org/10.1785/0220210004">https://doi.org/10.1785/0220210004</a>
 </p>
+
+Contacts
+--------
+
+Kate Allstadt, [kallstadt@usgs.gov](mailto:kallstadt@usgs.gov)  
+Liam Toney, [ltoney@usgs.gov](mailto:ltoney@usgs.gov)
